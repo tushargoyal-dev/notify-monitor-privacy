@@ -16,7 +16,7 @@ p { margin:.75rem 0 }
 <body>
 <main>
 <h1>Notify Monitor Privacy Policy</h1>
-<p><strong>Effective date:</strong> December 13, 2026</p>
+<p><strong>Effective date:</strong> December 14, 2026</p>
 
 <h2>What the app accesses</h2>
 <p>Notify Monitor uses Android notification-listener access only after you grant both the in-app privacy consent and Android special access. Android supplies notifications in the background, including when the app is closed. Notify Monitor checks the source package first. Only for sources selected in enabled rules does it parse the app label, notification identifier, time, title and message text. Notification matching happens on your device.</p>
@@ -24,6 +24,9 @@ p { margin:.75rem 0 }
 
 <h2>What is sent</h2>
 <p>Every forwarded notification includes the source app name or, if unavailable, its package name. You choose whether to include the matching title and body. Redaction of likely one-time codes is optional and can miss sensitive text. Selected content is sent over HTTPS only to Discord or Telegram destinations that you configure. Those services process delivered messages under their own terms and privacy policies. People with access to the destination may see, save or share messages. Delivery uses your Discord webhook or Telegram bot token and chat ID. A destination test sends sample text. Deleting local data cannot remove messages already delivered or recall a request in progress.</p>
+
+<h2>Optional Telegram chat lookup</h2>
+<p>If you tap Find chat, Notify Monitor uses your bot token to request recent bot updates from Telegram over HTTPS. These can include messages and chat identities unrelated to setup. The app processes them in memory on this device, shows chat choices for recent /start commands, and does not store the updates or send them elsewhere. Saving a destination keeps the bot token and selected chat ID encrypted. You can enter a chat ID manually instead.</p>
 
 <h2>Storage and retention</h2>
 <p>Destination credentials and queued notification content are encrypted on-device with an Android Keystore key. The app masks saved credentials in the interface. Activity stores source label, automation, destination, delivery status, response code, and time, but never the complete notification body.</p>
